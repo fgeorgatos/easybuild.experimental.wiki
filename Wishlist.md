@@ -4,17 +4,17 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 # USER-oriented features:
 * Add possibility to save the logfile somewhere even when failures happen (/tmp is no good for queue submitted jobs)
  * interim solution is to use -ld; OK.
- * ANSWER: "/tmp" is hardcoded now, so an issue needs to be opened for this; See closed issue #84
+ * ANSWER: "/tmp" is hardcoded now, so an issue needs to be opened for this; See closed issue [#84](https://github.com/hpcugent/easybuild/pull/84) and/or commit [0c15839](https://github.com/hpcugent/easybuild/commit/0c15839e574ff4227e12fccf849bc9e0a619738a)
+* Consider category-oriented module sets (eg. `module load bioinformatics-tools`)
+ * may be done outside of EB logic, IFF the meaning is to mangle MODULEPATH? "moduleclass" can help
+ * ANSWER: either as said OR, produce an easyconfig with multiple dependencies; TBD
+* Allow for custom-definition of easyblock paths (instead of enforcing any "a-z/" dir structure
+ * ANSWER: it seems to be OK w. PYTHON_PATH? nope, the a-z dirs need to have "reverse" mapping (ref. ".."); TBD; refer to open issue: https://github.com/hpcugent/easybuild/issues/87
 * Consider support of "formal" language to describe *package info & dependencies*, eg. CUDF syntax
  * http://blog.mancoosi.org
  * http://www.mancoosi.org/papers/cbse11.pdf "MPM: a modular package manager"
  * http://arxiv.org/abs/1109.0456 "Aligning component upgrades"
  * ANSWER: may consider; TBD
-* Consider category-oriented module sets (eg. `module load bioinformatics-tools`)
- * may be done outside of EB logic, IFF the meaning is to mangle MODULEPATH? "moduleclass" can help
- * ANSWER: either as said OR, produce an easyconfig with multiple dependencies; TBD
-* Allow for custom-definition of easyblock paths (instead of enforcing any "a-z/" dir structure
- * ANSWER: it seems to be OK w. PYTHON_PATH? nope, the a-z dirs need to have "reverse" mapping (ref. ".."); TBD
 * How to organize a collection of .eb files coming from different sources? (eg. distinct git repos)
  * Seen at http://joeyh.name/code/mr/ : "When updating a git repository, pull from two different upstreams and merge the two together."
  * ie. can EasyBuild --robot dependency resolution support multiple paths?
@@ -22,7 +22,7 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 * Consider integrated support for relocatable .rpms (with --prefix), .srpms & RPM's .spec files
  * in effect, let's create a handler for non "*.eb" suffixes to be managed externally; that would allow
    to create from eg. a .spec file (for RPMs) the equivalent .eb, then parse that from "stdio" 
- * ANSWER: it's already supported, but in previous versions; to be cleaned up
+ * ANSWER: it is already supported, but in previous versions; to be cleaned up
 * extreme thought: yes, this is an extreme thought: consider module search/install extensions!
  * ANSWER: or try that with "module load" instead ;-)
 * promote easybuild within bioinformatics community, esp. for "clinical or translational workflows", as described below: http://www.bioinfo-core.org/index.php/11th_Discussion-7_November_2011#Topic_2:_Managing_and_Tracking_Software_Updates_.28Led_by_Brent_Richter.29
@@ -39,6 +39,7 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 # SYSADMIN-oriented features:
 
 * Define the *namespace* "by a standard"; eg. like [https://github.com/fgeorgatos/HPC-RFC/blob/master/0001/0001.md]
+ * Overall, standard EasyBuild is pretty good in this; some tweaking is needed for the next one
 * Give freedom to define the namespace format (eg. original Package names OR the lower case version)
  * allow to export *namespace* in both UpperCase and LowerCase conventions # a post-install hook? TBD
 * Support more configurable formats of version strings (check below, how other HPC sites do it)

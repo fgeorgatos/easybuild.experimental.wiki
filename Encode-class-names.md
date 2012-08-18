@@ -1,4 +1,3 @@
-
 Since package names can be arbitrary and may begin with numberals (7zip)
 or contain characters that are not great as classnames  (c++, C#),
 a function is needed to remap those names to more "safe" alternatives,
@@ -59,8 +58,8 @@ def encode_string(name):
                '?': "_question_",
                '@': "_atsign_",
                '[': "_leftbracket_",
-               '\'': "_apostrophe_",
-               '\\': "_backslash_",
+               '\\'': "_apostrophe_",
+               '\\\\': "_backslash_",
                ']': "_rightbracket_",
                '^': "_circumflex_",
                '_': "_underscore_",

@@ -7,3 +7,7 @@ Welcome to the easybuild.experimental wiki!
 # Build ports naming conventions
 
 [[Build ports naming conventions]]
+
+# Encode class names
+
+[[Encode class names]]

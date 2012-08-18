@@ -51,7 +51,7 @@ Here is a list of features that are desired to have in next versions of EasyBuil
  * provide hooks for gnu/gcc/intel/pgi etc strings
  * IDEA: For now, supply a "custom_namespace_function" variable, to define eg. modulename.lower();
 * Provide some smart way to handle osdependencies like "tcsh" which may have no meaning on Debian # a particularly important case are the boost-devel vs boost-dev differences (rpm vs deb conventions)
- * and for now allow escaping with --ignore-osdependencies
+ * and for now allow escaping with --ignore-osdependencies ; See [#102](https://github.com/hpcugent/easybuild/issues/102)
 
 # Building GROMACS-GPU
 

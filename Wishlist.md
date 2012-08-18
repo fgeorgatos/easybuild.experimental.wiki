@@ -30,7 +30,11 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 * support cmake-like builds (see example below)
  * ANSWER: for the default case an easyblock is upcoming; TBD
 * how to override certain steps ("/bin/true" is considered a hack as of now)
- * ANSWER: to be discussed; first create wiki page with all the [[Build ports naming conventions]]
+ * ANSWER: TBD
+* define function names (eb steps) in accordance with common community conventions
+ * ANSWER: to be discussed; let's first create a wiki page with all the [[Build ports naming conventions]]
+[#99](https://github.com/hpcugent/easybuild/issues/99)
+
 * Consider the bigger picture as seen at http://eniac.cyi.ac.cy/display/UserDoc/HPC+Baseline+Configuration
  * ANSWER: discussed; interesting organizational method for Flamish supercomputing activities
 * BENELUX collab?

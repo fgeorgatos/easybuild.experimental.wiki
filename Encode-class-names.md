@@ -6,13 +6,13 @@ in a way that maintains the following properties:
 * reversibility & mapping: it should reflect well the original name
 * standardization: it should follow established practice, if any
 * extendibility: the logic should be extendable for future needs
-* nameclash-free: class names are prefixed with "EB_", by default
+* nameclash-free: class names are prefixed with "EB\_", by default
 
 So, here is the current code implementing this, which is hopefully
 self-documenting.
 
 For the programmer, this means that if, for example, you are extending
-something called C++, your class name likely is "EB_C_plus__plus_".
+something called C++, your class name likely is "EB\_C\_plus\_\_plus\_".
 
 ```python
 def encode_string(name):

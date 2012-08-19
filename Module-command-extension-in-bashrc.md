@@ -2,6 +2,8 @@ The following could allow you to have a more interesting experience with environ
 
 ```bash
 
+# Supplied under an MIT/GPL context by Fotis.Georgatos@uni.lu
+
 export EBHOME="$HOME/easybuild"
 export CFGS="$EBHOME/easybuild/easyconfigs"
 

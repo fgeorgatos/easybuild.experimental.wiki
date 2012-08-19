@@ -27,8 +27,8 @@ r|`EB_r`
 map\\reduce|`EB_map_backslash_reduce`
 
 The encoding function can handle even more complicated package names, like:
-      name: `0_foo+0x0x#-$__`
-      becomes: `0_underscore_foo_plus_0x0x_hash__minus__dollar__underscore__underscore_`
+ * name: `0_foo+0x0x#-$__`
+  * becomes: `0_underscore_foo_plus_0x0x_hash__minus__dollar__underscore__underscore_`
     
 It has been inspired by the concepts seen at: (but in lowercase style)
 * http://fossies.org/dox/netcdf-4.2.1.1/escapes_8c_source.html

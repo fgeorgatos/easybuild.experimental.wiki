@@ -72,6 +72,8 @@ configure|	Configure the port.  Some ports will ask you questions during this st
 build|	Build the port.  This is the same as calling the all target.
 install|	Install the port and register it with the package system. This is all you really need to do.
 
+Ref: man page for ports
+
 ## RPM spec
 
 |name|from |to    |what the function is about
@@ -82,6 +84,8 @@ install|	Install the port and register it with the package system. This is all y
 %install|	%_builddir|	%_buildrootdir|	This reads the files underneath the build directory %_builddir and writes to a directory underneath the build root directory %_buildrootdir. The files that are written are the files that are supposed to be installed when the binary package is installed by an end-user. Beware of the weird terminology: The build root directory is not the same as the build directory. This is often implemented by running "make install".
 bin|	%_buildrootdir|	%_rpmdir|	This reads the files underneath the build root directory %_buildrootdir to create binary RPM packages underneath the RPM directory %_rpmdir. Inside the RPM directory is a directory for each architecture, and a "noarch" directory for packages that apply to any architecture. These RPM files are the packages for users to install.
 src|	%_sourcedir|	%_srcrpmdir|	This creates a source RPM package (.src.rpm) inside the source RPM directory %_srcrpmdir. These files are needed for reviewing and updating packages.
+
+Ref: http://www.rpm.org/max-rpm-snapshot/ch-rpm-b-command.html
 
 ### judicium
 

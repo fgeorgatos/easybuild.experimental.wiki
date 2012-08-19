@@ -1,4 +1,3 @@
-
 Since package names can be arbitrary and may begin with numberals (7zip)
 or contain characters that are not great as classnames  (c++, C#),
 a function is needed to remap those names to more "safe" alternatives,
@@ -32,11 +31,11 @@ The encoding function can handle even more complicated package names, like:
       becomes: '0_underscore_foo_plus_0x0x_hash__minus__dollar__underscore__underscore_'
     
 It has been inspired by the concepts seen at: (but in lowercase style)
-    * http://fossies.org/dox/netcdf-4.2.1.1/escapes_8c_source.html
-    * http://celldesigner.org/help/CDH_Species_01.html
-    * http://research.cs.berkeley.edu/project/sbp/darcsrepo-no-longer-updated/src/edu/berkeley/sbp/misc/ReflectiveWalker.java
+* http://fossies.org/dox/netcdf-4.2.1.1/escapes_8c_source.html
+* http://celldesigner.org/help/CDH_Species_01.html
+* http://research.cs.berkeley.edu/project/sbp/darcsrepo-no-longer-updated/src/edu/berkeley/sbp/misc/ReflectiveWalker.java
 and can be extended freely as per ISO/IEC 10646:2012 / Unicode 6.1 names:
-    * http://www.unicode.org/versions/Unicode6.1.0/ 
+* http://www.unicode.org/versions/Unicode6.1.0/ 
 For readability of >2 words, it is suggested to use _CamelCase_ style.
 So, yes, '_GreekSmallLetterEtaWithPsiliAndOxia_' *could* indeed be a fully
 valid package name; package "electron" in the original spelling anyone? ;-)

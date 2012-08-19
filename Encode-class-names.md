@@ -9,26 +9,26 @@ in a way that maintains the following properties:
 * extendibility: the logic should be extendable for future needs
 * nameclash-free: class names are prefixed with "EB\_", by default
 
-The function encode\_class\_name returns the encoded version of a class name
-and is in turned based on an "EB\_" prefix and the encode_string function.
+The function `encode_class_name` returns the encoded version of a class name
+and is in turned based on an `EB_` prefix and the `encode_string` function.
 
 For the programmer, this means that if, for example, you are extending
-something called C++, your class name likely is "EB\_C\_plus\_\_plus\_".
+something called C++, your class name likely is `EB_C_plus__plus_`".
 
 Samewise:
 
 package name|class name
 ------------|----------
-7zip|EB\_7zip
-C#|EB\_C\_hash\_
-Charm++|EB\_Charm\_plus\_\_plus\_
-R|EB\_R
-r|EB\_r
-map\\reduce|EB\_map\_backslash\_reduce
+7zip|`EB_7zip`
+C#|`EB_C_hash_`
+Charm++|`EB_Charm_plus__plus_`
+R|`EB_R`
+r|`EB_r`
+map\\reduce|`EB_map_backslash_reduce`
 
 The encoding function can handle even more complicated package names, like:
-      example: '0\_foo+0x0x#-$\_\_'
-      becomes: '0\_underscore\_foo\_plus\_0x0x\_hash\_\_minus\_\_dollar\_\_underscore\_\_underscore\_'
+      name: `0_foo+0x0x#-$__`
+      becomes: `0_underscore_foo_plus_0x0x_hash__minus__dollar__underscore__underscore_`
     
 It has been inspired by the concepts seen at: (but in lowercase style)
 * http://fossies.org/dox/netcdf-4.2.1.1/escapes_8c_source.html

@@ -1,6 +1,9 @@
-The following could allow you to have a more interesting experience with environment modules:
+The following could allow you to have a more interesting experience with environment modules, place it in .bashrc:
 
 ```bash
+
+export EBHOME="$HOME/easybuild"
+export CFGS="$EBHOME/easybuild/easyconfigs"
 
 export EBPATH=~/easybuild/easybuild/easyconfigs:~/.local/easybuild/ebfiles_repo/:~/arena/pkg2eb/outdir/:~/easybuild_build/ # adjust as needed
 

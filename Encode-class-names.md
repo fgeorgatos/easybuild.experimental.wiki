@@ -13,7 +13,7 @@ The function `encode_class_name` returns the encoded version of a class name
 and is in turned based on an `EB_` prefix and the `encode_string` function.
 
 For the programmer, this means that if, for example, you are extending
-something called C++, your class name likely is `EB_C_plus__plus_`".
+something called C++, your class name likely is `EB_C_plus__plus_`.
 
 Samewise:
 

@@ -10,7 +10,7 @@ export CFGS="$EBHOME/easybuild/easyconfigs"
 export EBPATH=~/easybuild/easybuild/easyconfigs:~/.local/easybuild/ebfiles_repo/:~/arena/pkg2eb/outdir/:~/easybuild_build/ # adjust as needed
 
 module() {
-# local x ## this would be needed to avoid the global-default attitude of bash variables
+local x ## this would be needed to avoid the global-default attitude of bash variables
 
 if [ "$1" = "search" ]
 then

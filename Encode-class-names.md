@@ -9,8 +9,8 @@ in a way that maintains the following properties:
 * extendibility: the logic should be extendable for future needs
 * nameclash-free: class names are prefixed with "EB\_", by default
 
-The function encode_class_name returns the encoded version of a class name
-and is in turned based on an "EB_" prefix and the encode_string function.
+The function encode\_class\_name returns the encoded version of a class name
+and is in turned based on an "EB\_" prefix and the encode_string function.
 
 For the programmer, this means that if, for example, you are extending
 something called C++, your class name likely is "EB\_C\_plus\_\_plus\_".

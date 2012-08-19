@@ -24,7 +24,7 @@ C#|EB\_C\_hash\_
 Charm++|EB\_Charm\_plus\_\_plus\_
 R|EB\_R
 r|EB\_r
-map\\reduce|EB\_map\_slash\_reduce
+map\\reduce|EB\_map\_backslash\_reduce
 
 The encoding function can handle even more complicated package names, like:
       example: '0_foo+0x0x#-$__'

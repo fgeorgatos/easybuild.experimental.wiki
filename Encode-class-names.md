@@ -37,5 +37,5 @@ It has been inspired by the concepts seen at: (but in lowercase style)
 and can be extended freely as per ISO/IEC 10646:2012 / Unicode 6.1 names:
 * http://www.unicode.org/versions/Unicode6.1.0/ 
 For readability of >2 words, it is suggested to use \_CamelCase\_ style.
-So, yes, '\_GreekSmallLetterEtaWithPsiliAndOxia\_' *could* indeed be a fully
+So, yes, `_GreekSmallLetterEtaWithPsiliAndOxia_` *could* indeed be a fully
 valid package name; package "electron" in the original spelling anyone? ;-)

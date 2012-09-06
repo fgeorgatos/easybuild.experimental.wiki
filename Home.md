@@ -1,6 +1,7 @@
 Welcome to the easybuild.experimental wiki!
 
-Leave the EasyBuild files you wish to contribute under: [tree/master/users]
+Leave the EasyBuild files you wish to contribute under: https://github.com/fgeorgatos/easybuild.experimental/tree/master/users
+
 You MUST create a subdirectory there (prefer to pick your github name)
 and you MUST use Open Source licenses exclusively.
 

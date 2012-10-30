@@ -1,9 +1,9 @@
 
-
 # OpenSuse
 
 This one has a little bit too many subcategories; summary:
 
+~~~
 1 Amusement
 2 Development
 3 Documentation
@@ -12,9 +12,55 @@ This one has a little bit too many subcategories; summary:
 6 Multimedia
 7 Productivity
 8 System
+~~~
 
 Ref: http://en.opensuse.org/openSUSE:Package_group_guidelines
 
+# RHEL
+
+~~~
+Administration Tools
+Authoring and Publishing
+Development Libraries
+Development Tools
+DNS Name Server
+Eclipse
+Editors
+Engineering and Scientific
+FTP Server
+GNOME Desktop Environment
+GNOME Software Development
+Games and Entertainment
+Graphical Internet
+Graphics
+Java Development
+KDE (K Desktop Environment)
+KDE Software Development
+Legacy Network Server
+Legacy Software Development
+Legacy Software Support
+Mail Server
+Misc
+Multimedia
+MySQL Database
+Network Servers
+News Server
+Office/Productivity
+OpenFabrics Enterprise Distribution
+PostgreSQL Database
+Printing Support
+Server Configuration Tools
+Sound and Video
+System Tools
+Text-based Internet
+Web Server
+Windows File Server
+Windows PV Drivers
+X Software Development
+X Window System
+~~~
+
+Ref: https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Installation_Guide/s1-kickstart2-packageselection.html
 
 # Fedora
 
@@ -203,9 +249,15 @@ Text tools
 Toys
 Video
 ~~~
+
 Ref: http://wiki.mandriva.com/en/Development/Packaging/Groups
 
 # Other
+
+## WhoKnows
+
+|Category|Description|
+|--------|-----------|
 
 ## pkgsrc/NetBSD
 
@@ -220,6 +272,273 @@ comms         fonts         math          pkgtools      www
 converters    games         mbone         print         x11
 ~~~
 
+## portage
+
+~~~
+app-accessibility
+app-admin
+app-antivirus
+app-arch
+app-backup
+app-benchmarks
+app-cdr
+app-crypt
+app-dicts
+app-doc
+app-editors
+app-emacs
+app-emulation
+app-forensics
+app-i18n
+app-laptop
+app-misc
+app-mobilephone
+app-office
+app-pda
+app-portage
+app-shells
+app-text
+app-vim
+app-xemacs
+dev-ada
+dev-cpp
+dev-db
+dev-dotnet
+dev-embedded
+dev-games
+dev-haskell
+dev-java
+dev-lang
+dev-libs
+dev-lisp
+dev-lua
+dev-ml
+dev-perl
+dev-php
+dev-php5
+dev-python
+dev-ruby
+dev-scheme
+dev-tcltk
+dev-tex
+dev-texlive
+dev-util
+dev-vcs
+games-action
+games-arcade
+games-board
+games-emulation
+games-engines
+games-fps
+games-kids
+games-misc
+games-mud
+games-puzzle
+games-roguelike
+games-rpg
+games-server
+games-simulation
+games-sports
+games-strategy
+games-util
+gnome-base
+gnome-extra
+gnustep-apps
+gnustep-base
+gnustep-libs
+gpe-base
+gpe-utils
+java-virtuals
+kde-base
+kde-misc
+lxde-base
+mail-client
+mail-filter
+mail-mta
+media-fonts
+media-gfx
+media-libs
+media-plugins
+media-radio
+media-sound
+media-tv
+media-video
+net-analyzer
+net-dialup
+net-dns
+net-firewall
+net-fs
+net-ftp
+net-im
+net-irc
+net-libs
+net-mail
+net-misc
+net-nds
+net-news
+net-nntp
+net-p2p
+net-print
+net-proxy
+net-voip
+net-wireless
+net-zope
+perl-core
+rox-base
+rox-extra
+sci-astronomy
+sci-biology
+sci-calculators
+sci-chemistry
+sci-electronics
+sci-geosciences
+sci-libs
+sci-mathematics
+sci-misc
+sci-physics
+sci-visualization
+sec-policy
+sys-apps
+sys-auth
+sys-block
+sys-boot
+sys-cluster
+sys-devel
+sys-freebsd
+sys-fs
+sys-infiniband
+sys-kernel
+sys-libs
+sys-power
+sys-process
+www-apache
+www-apps
+www-client
+www-misc
+www-plugins
+www-servers
+x11-apps
+x11-base
+x11-drivers
+x11-libs
+x11-misc
+x11-plugins
+x11-proto
+x11-terms
+x11-themes
+x11-wm
+xfce-base
+xfce-extra
+virtual
+~~~
+
+Ref: http://www.funtoo-quebec.org/wiki/index.php/Catégories_dans_Portage
+Ref: http://praxis.edoceo.com/portage
+
+
+## macports
+
+~~~
+amusements
+aqua
+archivers
+audio
+benchmarks
+biology
+blinkenlights
+cad
+chat
+chinese
+comms
+compression
+cross
+crypt
+crypto
+database
+databases
+devel
+editor
+editors
+education
+electronics
+emacs
+emulators
+erlang
+finance
+fonts
+framework
+fuse
+games
+genealogy
+gis
+gnome
+gnustep
+graphics
+groovy
+gtk
+haskell
+html
+ipv6
+irc
+japanese
+java
+kde
+kde3
+kde4
+lang
+lua
+macports
+mail
+math
+mercurial
+ml
+mono
+multimedia
+mww
+net
+network
+news
+ocaml
+office
+palm
+parallel
+pdf
+perl
+php
+pim
+print
+python
+rox
+ruby
+russian
+scheme
+science
+security
+shell
+shells
+shibboleth
+spelling
+squeak
+sysutil
+sysutils
+tcl
+tex
+text
+textproc
+tk
+unicode
+vnc
+win32
+wsn
+www
+x11
+x11-font
+x11-wm
+xfce
+xml
+yorick
+zope
+~~~
 
 ## Maemo
 

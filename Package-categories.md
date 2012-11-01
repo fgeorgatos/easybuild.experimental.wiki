@@ -1,18 +1,14 @@
-
 # OpenSuse
 
 This one has a little bit too many subcategories; summary:
-
-~~~
-1 Amusement
-2 Development
-3 Documentation
-4 Hardware
-5 Metapackages
-6 Multimedia
-7 Productivity
-8 System
-~~~
+* Amusement
+* Development
+* Documentation
+* Hardware
+* Metapackages
+* Multimedia
+* Productivity
+* System
 
 Ref: http://en.opensuse.org/openSUSE:Package_group_guidelines
 
@@ -616,3 +612,95 @@ Available Groups:
 ~~~
 
 Ref: yum grouplist
+
+##
+
+* Accessibility
+* Archiving
+ * Backup
+ * Cd burning
+ * Compression
+ * Other
+* Communications
+* Databases
+* Development
+ * C
+ * C++
+ * Databases
+ * Debuggers
+ * Documentation
+ * Functional
+ * GNOME and GTK+
+ * Haskell
+ * Java
+ * KDE and QT
+ * Kernel
+ * Lisp
+ * ML
+ * Other
+ * Perl
+ * Python
+ * Ruby
+ * Scheme
+ * Tcl
+ * Tools
+* Documentation
+* Editors
+* Education
+* Emulators
+* File tools
+* #Games
+* #Graphical desktop
+* Graphics
+* Monitoring
+* Networking
+ * #Chat
+ * DNS
+ * File transfer
+ * #IRC
+ * #Instant messaging
+ * Mail
+ * #News
+ * Other
+ * Remote access
+ * WWW
+* Office
+* Publishing
+* Sciences
+ * Chemistry
+ * Computer science
+ * Geosciences
+ * Mathematics
+ * Other
+ * Physics
+* Security
+ * Antivirus
+ * Networking
+* Shells
+* Sound
+* System
+ * Base
+  * Configuration
+  * Boot and Init
+  * Hardware
+  * Networking
+  * Other
+  * Packaging
+  * Printing
+ * Fonts
+  * True type
+  * Type1
+  * X11 bitmap
+ * Internationalization
+ * Kernel and hardware
+ * Legacy libraries
+ * Libraries
+ * Servers
+ * X11
+ * XFree86
+* Terminals
+* Text tools
+* Toys
+* Video
+
+Ref: http://sisyphus.ru/en/packages/

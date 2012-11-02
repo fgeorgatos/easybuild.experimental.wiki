@@ -13,7 +13,7 @@ It includes both **site** and **unix distro** categorization of packages.
 (only listing the ones which are categories indeed)
 
 * bio
-* cae
+* cae # this is a little bit special, supposed to mean "computer automated engineering"
 * chem
 * compiler
 * debugger

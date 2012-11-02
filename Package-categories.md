@@ -1,13 +1,14 @@
-
 The reason this wiki page exists at all is, to identify the best way(s)
 to categorize easybuild generated modules into subcategories,
 especially for the situation that many many modules are being provided.
 
 It includes both **site** and **unix distro** categorization of packages.
+* PRACE Tier-0 systems: HLRS, JUELICH, LRZ, CEA, BSC, CINECA
+* Unix / Linux distributions: OpenSuse, RHEL, Fedora, Debian, Mandriva, pkgsrc, portage, macports ...
 
-The first bunch are the so-called PRACE Tier-0 systems.
+# PRACE Tier-0 systems
 
-# HLRS / HERMIT modules
+## HLRS / HERMIT modules
 
 (only listing the ones which are categories indeed)
 
@@ -33,7 +34,7 @@ Without having a tool like EasyBuild, it's not wonder they have git under two ca
 
 Ref: https://wickie.hlrs.de/platforms/index.php/Module_Overview
 
-# Juelich / JUGENE modules
+## Juelich / JUGENE modules
 
 * /usr/local/modulefiles/ITM
 * /usr/local/modulefiles/COMPILER
@@ -45,7 +46,7 @@ Ref: https://wickie.hlrs.de/platforms/index.php/Module_Overview
 
 Ref: http://www.fz-juelich.de/ias/jsc/EN/Expertise/Supercomputers/JUGENE/UserInfo/ModuleEnvironment.html
 
-# LRZ modules
+## LRZ modules
 
 * applications: third party application programs will be entered here
 * compilers: programs for converting language source to machine code
@@ -57,7 +58,7 @@ Ref: http://www.fz-juelich.de/ias/jsc/EN/Expertise/Supercomputers/JUGENE/UserInf
 
 Ref: http://www.lrz.de/services/software/utilities/modules/
 
-# CEA.FR (Curie system) modules
+## CEA.FR (Curie system) modules
 
 * Curie's software documentation
 * Mathematical libraries
@@ -70,7 +71,7 @@ Ref: http://www.lrz.de/services/software/utilities/modules/
 
 Ref: http://www-hpc.cea.fr/docs/Curie-software-documentation.html
 
-# BSC / MareNostrum modules
+## BSC / MareNostrum modules
 
 * Environment: modulefiles dedicated to prepare the environment, for example, get all necessary variables to use mpi2 to compile and even run programs
 * Tools: useful tools which can be used at any time (php, perl, ...)
@@ -81,7 +82,7 @@ Ref: http://www-hpc.cea.fr/docs/Curie-software-documentation.html
 Ref: http://www.bsc.es/media/859.pdf , p. 19
 
 
-# Cineca.it / FERMI modules
+## Cineca.it / FERMI modules
 
 * Chemistry
 * Physics
@@ -95,10 +96,9 @@ Ref: http://www.bsc.es/media/859.pdf , p. 19
 
 Ref: http://www.hpc.cineca.it/content/application-software-science
 
+# Unix / Linux distributions
 
-
-
-# OpenSuse
+## OpenSuse
 
 This one has a little bit too many subcategories; summary:
 * Amusement
@@ -112,7 +112,7 @@ This one has a little bit too many subcategories; summary:
 
 Ref: http://en.opensuse.org/openSUSE:Package_group_guidelines
 
-# RHEL
+## RHEL
 
 ~~~
 Administration Tools
@@ -158,7 +158,7 @@ X Window System
 
 Ref: https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Installation_Guide/s1-kickstart2-packageselection.html
 
-# Fedora
+## Fedora
 
 ~~~
 Amusements/Games
@@ -192,7 +192,7 @@ User Interface/X
 User Interface/X Hardware Support
 ~~~
 
-# Debian
+## Debian
 
 |Category|Description|
 |--------|-----------|
@@ -250,7 +250,7 @@ User Interface/X Hardware Support
 |Xfce | Xfce, a fast and lightweight Desktop Environment.|
 |Zope-Plone Framework | Zope Application Server and Plone Content Managment System.|
 
-# Mandriva
+## Mandriva
 
 ~~~
 Accessibility
@@ -347,13 +347,6 @@ Video
 ~~~
 
 Ref: http://wiki.mandriva.com/en/Development/Packaging/Groups
-
-# Other
-
-## WhoKnows
-
-|Category|Description|
-|--------|-----------|
 
 ## pkgsrc/NetBSD
 
@@ -636,7 +629,16 @@ yorick
 zope
 ~~~
 
-## Maemo
+
+## Other
+
+### WhoKnows
+
+|Category|Description|
+|--------|-----------|
+
+
+### Maemo
 
 * accessories
 * communication
@@ -649,7 +651,7 @@ zope
 * themes
 * tools
 
-## From ui10.hep.ntua.gr
+### From ui10.hep.ntua.gr
 
 ~~~
 Installed Groups:
@@ -713,7 +715,7 @@ Available Groups:
 
 Ref: yum grouplist
 
-##
+### Sisyphys?
 
 * Accessibility
 * Archiving

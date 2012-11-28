@@ -45,8 +45,7 @@ we'll have supplies throughout the day and have breaks as needed.
 - Who should attend?
 
 It would be ideal that at least one scripting-skills-person per group PI joins in, 
-minimum on the first session -if you (or your group) are a regular cluster user- 
-Read below for the audience profile of the people that we think would be interested.
+minimum on the first session -if you (or your group) are a regular cluster user- .
 
 If you hold a case of an HPC software setup problem that you believe is a common need
 and relates to the organization of our HPC environment, this is within our focus.
@@ -60,14 +59,14 @@ with basic guidelines. From then on, the hackathon will commence.
 Hackathon note: informal presentations, no need to prepare slides
  * (_Kenneth_) overview of current open bug/feature requests (~top10)
  * (_Fotis_) overview of current open bug/feature requests (~top10)
- * all-hands: local interests and [wishlist](2nd-EasyBuild-hackathon---wishlist)
+ * all-hands: local interests and [wishlist](2nd-EasyBuild-hackathon-wishlist)
 
 
 ###  discussions
  * _(Kenneth)_ public bug tracker (GitHub issue tracker?)
  * _(Kenneth)_ policy for [contributing back](Contributing back) to EasyBuild (feature branches, pull requests, code review, release manager)
 
-###  hacking
+### hacking
  * bug fixing
  * cleaning up work by local hands
  * finish work for v1.X release

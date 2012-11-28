@@ -1,4 +1,4 @@
-# Joint HPC.UNI.LU Users Meeting / HPCBIOS kick off / 2nd EasyBuild hackathon
+# Joint HPC.UNI.LU Users Meeting, HPCBIOS kick off and, 2nd EasyBuild hackathon
 
 ### Basic Information
 
@@ -9,7 +9,7 @@
 #### Location details
 
 The meeting room is **E-012 at Kirchberg campus**, ie. Building E, ground floor;
-Snail-mail address: Faculty of Science, Technology and Communication // 6, rue Coudenhove-Kalergi, L-1359 Luxembourg-Kirchberg; ([see more info](http://wwwen.uni.lu/fstc/contact_and_access))
+* Snail-mail address: Faculty of Science, Technology and Communication // 6, rue Coudenhove-Kalergi, L-1359 Luxembourg-Kirchberg; ([see more info](http://wwwen.uni.lu/fstc/contact_and_access))
 
 
 ### Attendees
@@ -58,8 +58,10 @@ Thursday morning will include the regular Users Meeting presentation
 with basic guidelines. From then on, the hackathon will commence.
 
 Hackathon note: informal presentations, no need to prepare slides
- * (_Kenneth_) overview of current open bug/feature requests (top5/10)
- * (_Fotis_) overview of current open bug/feature requests (top5/10)
+ * (_Kenneth_) overview of current open bug/feature requests (~top10)
+ * (_Fotis_) overview of current open bug/feature requests (~top10)
+ * all-hands: local interests and [wishlist](2nd-EasyBuild-hackathon---wishlist)
+
 
 ###  discussions
  * _(Kenneth)_ public bug tracker (GitHub issue tracker?)

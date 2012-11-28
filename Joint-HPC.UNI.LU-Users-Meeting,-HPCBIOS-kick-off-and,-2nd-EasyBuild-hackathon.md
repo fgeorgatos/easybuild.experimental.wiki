@@ -59,7 +59,7 @@ with basic guidelines. From then on, the hackathon will commence.
 Hackathon note: informal presentations, no need to prepare slides
  * (_Kenneth_) overview of current open bug/feature requests (~top10)
  * (_Fotis_) overview of current open bug/feature requests (~top10)
- * all-hands: local interests and [wishlist](2nd-EasyBuild-hackathon-wishlist)
+ * all-hands: local interests and [wishlist](2nd-EasyBuild-hackathon----wishlist)
 
 
 ###  discussions

@@ -1,4 +1,3 @@
-
 # EasyBuild User Wishlists
 
 ### Wishlist by Fotis
@@ -40,3 +39,36 @@
 * #130 support specifying setenv statements to be added to module file, in easyconfig
 * #111 MTL4 download url is broken
 * #198 make EasyBuild add patches to easyconfig repository
+
+
+### Topic TBD 0
+
+wiki2beamer/0.9.5-FG20121128 vs wiki2beamer/0.9.5
+
+### Topic TBD 1
+http://nvie.com/posts/a-successful-git-branching-model/
+
+### Topic TBD 2
+* oss licenses compatibility graph
+
+### Topic TBD 3
+* idea to provide a default best-effort sanitycheck in .eb reports
+
+### Topic TBD 4
+
+Suggestion to amend the suffix of goalf/1.1.0-no-OFED
+ref: https://github.com/hpcugent/easybuild/issues/140
+
+I can't grasp very well what is the impact of this but,
+while considering that we will eventually want to have more complex namespaces/strings,
+things like the following should be possible:
+
+goalf/1.1.0-no-OFED/mystring-ofdeps/64bit
+goalf/1.1.0-no-OFED/mystring-ofdeps/32bit
+
+since the convention for EB is to name the whole dependency stack, I wonder if the following makes any sense:
+* The dependency is implied by "name + 1st version component" - this does not break current practice
+* The further strings components (eg. mystring-ofdeps/32bit) are discarded in the name but enforced when desired in the modulefile.
+
+Food for thought: how to allow for both 32bit and 64bit compilers and libraries?
+

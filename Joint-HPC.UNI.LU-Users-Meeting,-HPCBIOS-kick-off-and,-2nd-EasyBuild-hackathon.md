@@ -17,7 +17,11 @@ The meeting room is **E-012 at Kirchberg campus**, ie. Building E, ground floor;
 N attendees:
 * Fotis Georgatos (University of Luxembourg, contributor/sysadmin)
 * Kenneth Hoste (HPC-UGent, developer/release manager)
-* ...fill-in as needed...
+* Cédric Laczny (Univ. of Luxembourgh, PhD student) [Thu]
+* Xavier Besseron (Univ. of Luxembourg, post-doc)
+* Valentin (Univ. of Luxembourg, Ms student)
+* Jos (Univ. of Luxembourg)
+* others (?)
 
 ## Agenda
 

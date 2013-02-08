@@ -1,18 +1,19 @@
 OK, here we go.
 
 It seems that the python mechanisms to install easybuild are not portable enough across different platforms;
-here is an attempt to document the method that I have been using since day 1 and has been very robust, up to now. It is simply based on git with github.com and a couple manual commands:
+here is an attempt to document the method that I have been using since day 1 and has been very robust, up to now. 
+
+It is simply based on env-modules & git (with github.com default repos) and a handful of manual commands:
 
 ```
-export WHERE=/opt/apps/local/software/easybuild/1.1.0 # wherever you fancy place the installation
-mkdir $WHERE
-cd $WHERE
+export WHERE=/opt/apps/local/software/easybuild/1.1.0 # wherever you fancy to place the installation
+mkdir $WHERE && cd $WHERE
 git clone git@github.com:hpcugent/easybuild-easyframework.git
 git clone git@github.com:hpcugent/easybuild-easyblocks.git
 git clone git@github.com:hpcugent/easybuild-easyconfigs.git
 ```
 
-and the modulefile follows hereby:
+and the related modulefile follows hereby:
 (eg. save it a file, eg. /opt/apps/local/modules/all/easybuild/1.1.0, and then try `module load /opt/apps/local/modules/all/easybuild/1.1.0`) 
 
 ```
@@ -74,6 +75,8 @@ https://github.com/fgeorgatos/easybuild-framework/blob/develop/share/man/man1/eb
 (the generation of this file is not yet automated in the framework but it may happen any time soon)
 
 If you adjust the MODULEPATH accordingly, you should now be able to do `module load easybuild ; man eb` etc!
+
+At this point, the Python elegant language takes over :-P (just pick a compatible version)
 
 enjoy,
 Fotis

@@ -69,7 +69,11 @@ setenv	EBROOTEASYBUILD		$root
 setenv	EBVERSIONEASYBUILD	$ebver
 ```
 
-If you adjust the MODULEPATH accordingly, you should now be able to do `module load easybuild` etc!
+You might want to look at this one, in order to feed the manpage directory correctly:
+https://github.com/fgeorgatos/easybuild-framework/blob/develop/share/man/man1/eb.1
+(the generation of this file is not yet automated in the framework but it may happen any time soon)
+
+If you adjust the MODULEPATH accordingly, you should now be able to do `module load easybuild ; man eb` etc!
 
 enjoy,
 Fotis

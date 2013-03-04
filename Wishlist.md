@@ -2,19 +2,20 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 (importance of them varies according to who you ask ;-)
 
 # USER-oriented features:
-* Add possibility to save the logfile somewhere even when failures happen (/tmp is no good for queue submitted jobs)
- * interim solution is to use -ld; OK.
- * ANSWER: "/tmp" is hardcoded now, so an issue needs to be opened for this; See closed issue [#84](https://github.com/hpcugent/easybuild/pull/84) and/or commit [0c15839](https://github.com/hpcugent/easybuild/commit/0c15839e574ff4227e12fccf849bc9e0a619738a)
-* Consider category-oriented module sets (eg. `module load bioinformatics-tools`)
+* Consider category-oriented module sets (eg. `module load bioinformatics-tools`); **Expand categories**
  * may be done outside of EB logic, IFF the meaning is to mangle MODULEPATH? "moduleclass" can help
  * ANSWER: either as said OR, produce an easyconfig with multiple dependencies; TBD
+* Add possibility to save the logfile somewhere even when failures happen (/tmp is no good for queue submitted jobs)
+ * interim solution is to use -ld; OK. "works-for-us"
+ * ANSWER: "/tmp" is hardcoded now, open issue if change required; See closed issue [#84](https://github.com/hpcugent/easybuild/pull/84) and/or commit [0c15839](https://github.com/hpcugent/easybuild/commit/0c15839e574ff4227e12fccf849bc9e0a619738a)
 * Allow for custom-definition of easyblock paths (instead of enforcing any "a-z/" dir structure
- * ANSWER: it seems to be OK w. PYTHON_PATH? nope, the a-z dirs need to have "reverse" mapping (ref. ".."); TBD; refer to open issue: https://github.com/hpcugent/easybuild/issues/87
+ * ANSWER: it seems to be OK w. PYTHON_PATH? nope, the a-z dirs need to have "reverse" mapping (ref. ".."); TBD; refer to open issue: https://github.com/hpcugent/easybuild/issues/87; Addressed, see:
+   https://github.com/hpcugent/easybuild/wiki/Setting-up-your-own-easyblocks-repository
 * Consider support of "formal" language to describe *package info & dependencies*, eg. CUDF syntax
  * http://blog.mancoosi.org
  * http://www.mancoosi.org/papers/cbse11.pdf "MPM: a modular package manager"
  * http://arxiv.org/abs/1109.0456 "Aligning component upgrades"
- * ANSWER: may consider; TBD
+ * ANSWER: may consider; TBD/postponed.
 * How to organize a collection of .eb files coming from different sources? (eg. distinct git repos)
  * Seen at http://joeyh.name/code/mr/ : "When updating a git repository, pull from two different upstreams and merge the two together."
  * ie. can EasyBuild --robot dependency resolution support multiple paths?
@@ -22,18 +23,20 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 * Consider integrated support for relocatable .rpms (with --prefix), .srpms & RPM's .spec files
  * in effect, let's create a handler for non "*.eb" suffixes to be managed externally; that would allow
    to create from eg. a .spec file (for RPMs) the equivalent .eb, then parse that from "stdio" 
- * ANSWER: it is already supported, but in previous versions; to be cleaned up
+ * ANSWER: it was supported, in previous versions; to be cleaned up
 * extreme thought: yes, this is an extreme thought: consider module search/install extensions!
  * ANSWER: or try that with "module load" instead ;-)
+ * FG: has a toy setup that actually does this playing around $CFGS and it works nicely
 * promote easybuild within bioinformatics community, esp. for "clinical or translational workflows", as described below: http://www.bioinfo-core.org/index.php/11th_Discussion-7_November_2011#Topic_2:_Managing_and_Tracking_Software_Updates_.28Led_by_Brent_Richter.29
  * ANSWER: makes sense to approach communities; TBD
 * support cmake-like builds (see example below)
- * ANSWER: for the default case an easyblock is upcoming; TBD
+ * ANSWER: for the default case an easyblock is upcoming; TBD; Update: DONE!
 * how to override certain steps ("/bin/true" is considered a hack as of now)
- * ANSWER: TBD
+ * ANSWER: TBD; Update: DONE! (via skip_steps)
 * define function names (eb steps) in accordance with common community conventions
  * ANSWER: to be discussed; let's first create a wiki page with all the [[Build ports naming conventions]]
 [#99](https://github.com/hpcugent/easybuild/issues/99)
+ * Update: DONE! as of v1.0.0
 
 * Consider the bigger picture as seen at http://eniac.cyi.ac.cy/display/UserDoc/HPC+Baseline+Configuration
  * ANSWER: discussed; interesting organizational method for Flamish supercomputing activities
@@ -43,17 +46,20 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 # SYSADMIN-oriented features:
 
 * Define the *namespace* "by a standard"; eg. like [https://github.com/fgeorgatos/HPC-RFC/blob/master/0001/0001.md]
- * Overall, standard EasyBuild is pretty good in this; some tweaking is needed for the next one
+ * Overall, standard EasyBuild namespace is pretty solid; some tweaking is needed for the next versions
 * Give freedom to define the namespace format (eg. original Package names OR the lower case version)
  * allow to export *namespace* in both UpperCase and LowerCase conventions # a post-install hook? TBD
+ * this is tracked here: https://github.com/hpcugent/easybuild-framework/issues/173
 * Support more configurable formats of version strings (check below, how other HPC sites do it)
  * nested levels (ie. split version string in sub sections)
  * provide hooks for gnu/gcc/intel/pgi etc strings
  * IDEA: For now, supply a "custom_namespace_function" variable, to define eg. modulename.lower();
 * Provide some smart way to handle osdependencies like "tcsh" which may have no meaning on Debian # a particularly important case are the boost-devel vs boost-dev differences (rpm vs deb conventions)
- * and for now allow escaping with --ignore-osdependencies ; See [#102](https://github.com/hpcugent/easybuild/issues/102)
+ * and for now allow escaping with --ignore-osdependencies ; See [#102](https://github.com/hpcugent/easybuild/issues/102); FG update: this now is handled with --strict=ignore
 
 # Building GROMACS-GPU
+
+This is just the cmake-style of building gromacs (latest), alternatives do exist.
 
 ```
 # GROMACS-GPU uses a cmake build-generator and makefiles on unix.

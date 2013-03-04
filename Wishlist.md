@@ -5,6 +5,7 @@ Here is a list of features that are desired to have in next versions of EasyBuil
 * Consider category-oriented module sets (eg. `module load bioinformatics-tools`); **Expand categories**
  * may be done outside of EB logic, IFF the meaning is to mangle MODULEPATH? "moduleclass" can help
  * ANSWER: either as said OR, produce an easyconfig with multiple dependencies; TBD
+ * Ref: https://github.com/hpcugent/easybuild-framework/issues/209
 * Add possibility to save the logfile somewhere even when failures happen (/tmp is no good for queue submitted jobs)
  * interim solution is to use -ld; OK. "works-for-us"
  * ANSWER: "/tmp" is hardcoded now, open issue if change required; See closed issue [#84](https://github.com/hpcugent/easybuild/pull/84) and/or commit [0c15839](https://github.com/hpcugent/easybuild/commit/0c15839e574ff4227e12fccf849bc9e0a619738a)

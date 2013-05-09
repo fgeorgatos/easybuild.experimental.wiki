@@ -1,5 +1,7 @@
 |Name:|Lmod|Environment Modules|
 |Ref. URL:|http://www.tacc.utexas.edu/tacc-projects/mclay/lmod|http://modules.sourceforge.net/|
+|Language|Lua|Tcl|
+|Can read|Lua/Tcl|Tcl|
 |Available since:|2008|1991|
 |env. vars prepend/append/setenv|YES|YES|
 |Package conflicts|YES|YES|

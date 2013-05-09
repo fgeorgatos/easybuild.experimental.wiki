@@ -10,4 +10,4 @@
 |Can "spider"|YES|NO|
 |Divide by toolchain|YES|NO|
 
-Both implementations are known to handle correctly: list, avail, load, unload, swap, purge
+Both implementations are known to handle correctly: list, avail, load, unload, swap, purge; "whatis" is known to be problematic in 64bit builds of env. modules - and perhaps keywords, too.

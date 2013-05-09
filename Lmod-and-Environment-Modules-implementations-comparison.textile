@@ -1,0 +1,13 @@
+|Name:|Lmod|Environment Modules|
+|Ref. URL:|http://www.tacc.utexas.edu/tacc-projects/mclay/lmod|http://modules.sourceforge.net/|
+|Available since:|2008|1991|
+|env. vars prepend/append/setenv|YES|YES|
+|Package conflicts|YES|YES|
+|Can handle dependencies|YES|YES|
+|Can handle hierarchies|YES|NO|
+|Can handle large environments|YES|>=3.2.10|
+|64bit bug-free|YES|NO|
+|Can "spider"|YES|NO|
+|Divide by toolchain|YES|NO|
+
+Both implementations are known to handle correctly: list, avail, load, unload, swap, purge

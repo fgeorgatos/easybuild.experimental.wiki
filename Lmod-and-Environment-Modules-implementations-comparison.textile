@@ -9,7 +9,7 @@
 |Can handle hierarchies|YES|NO|
 |Can handle large environments|YES|>=3.2.10|
 |64bit bug-free|YES|NO|
-|Can "spider"|YES|NO|
+|Can cache/"spider"|YES|NO|
 |Divide by toolchain|YES|NO|
 |Known to support flavors|NO|YES|
 

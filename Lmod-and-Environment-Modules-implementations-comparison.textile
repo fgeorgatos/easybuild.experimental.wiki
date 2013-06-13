@@ -1,6 +1,6 @@
 |Name:|Lmod|Environment Modules C|Environment Modules Tcl|
 |Implementation Language|Lua|C|Tcl|
-|Performance|slow!|fast|ok?|
+|Performance|ok?|fast|ok?|
 |Reference URL:|http://www.tacc.utexas.edu/tacc-projects/mclay/lmod|http://modules.sourceforge.net/|http://modules.sourceforge.net/|
 |Can read modulefiles in|Lua/Tcl|Tcl|Tcl|
 |Available since:|2008|1991|?|

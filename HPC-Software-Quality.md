@@ -14,3 +14,5 @@ such needs via weighting the software quality, as regards the installation aspec
 * **orthogonality**: do not hard-wire versions of software dependencies (incl. scripting languages etc)
 * **non-collission**: should allow two installers to run in parallel freely (eg. avoid /tmp/extractdir)
 * **documentation**: provide a quickstart style of guide for who care little about inners of the installer
+
+Check with ideas from http://en.wikipedia.org/wiki/Software_Sustainability_Institute

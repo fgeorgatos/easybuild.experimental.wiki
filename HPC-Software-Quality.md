@@ -19,4 +19,8 @@ such needs via weighting the software quality, as regards the installation aspec
 * **standards aware**: Follow wisely language (fi. C90) or implementation (fi. IEEE754) standards
 * **overrideable defaults**: as says, avoid hardwired parameters
 
+other traits:
+* be consistent in version number [announced and published via the binary](https://github.com/dzerbino/velvet/commit/d7996318a613d6431190f67d5357faba900c96ac#commitcomment-4622066)
+* avoid rewriting the same version number twice, for fixing bugs making changes etc - no matter how trivial
+
 Check with ideas from http://en.wikipedia.org/wiki/Software_Sustainability_Institute

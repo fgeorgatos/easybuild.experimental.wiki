@@ -3,10 +3,10 @@
 ### Wishlist by Fotis
 
 * #174/#121/#102 ; OSdependencies; it has become major priority to swap our info:
- http://hpcbios.readthedocs.org/en/latest/HPCBIOS_2011-90.html
+ http://hpcbios.readthedocs.org/en/latest/HPCBIOS_2012-90.html
 * Get local hands to work on items of issues: #333, #332, #269, #236, #192, #134
-* Users have fun with apps from "HPCBIOS_2011-97: Climate Science" & pointers
-* Users have fun with apps from "HPCBIOS_2011-94: Bioinformatics"  & pointers
+* Users have fun with apps from "HPCBIOS_2012-97: Climate Science" & pointers
+* Users have fun with apps from "HPCBIOS_2012-94: Bioinformatics"  & pointers
 * allow _vars for future extensions (notably I need to implement: _alt_versions)
 * need for a shared repo for software tarballs (mpiBLAST anyone?) related: #141
 * #214/#213, consider using the functionality of *git* for software checksums!!!

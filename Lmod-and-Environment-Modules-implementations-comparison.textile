@@ -1,13 +1,14 @@
 |Name:|Lmod|Environment Modules C|Environment Modules Tcl|
 |Implementation Language|Lua|C|Tcl|
-|Performance|ok?|ok?|ok?|
 |Reference URL:|http://www.tacc.utexas.edu/tacc-projects/mclay/lmod|http://modules.sourceforge.net/|http://modules.sourceforge.net/|
 |Can read modulefiles in|Lua/Tcl|Tcl|Tcl|
+|Performance|ok, with cache|poor if >1000|poor if >1000?|
 |Available since:|2008|?|1991|
 |env. vars prepend/append/setenv|YES|YES|YES|
 |Package conflicts|YES|YES|YES|
 |Can handle dependencies|YES|YES|YES|
 |Can handle hierarchies|YES|NO|NO|
+|Can handle nested versions|NO|YES|YES?|
 |Can handle large environments|YES|>=3.2.10|?|
 |64bit bug-free|YES|NO|?|
 |Show only defaults `-d`|YES|NO|NO|

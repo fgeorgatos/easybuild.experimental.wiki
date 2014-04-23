@@ -76,7 +76,7 @@ Ref: http://www-hpc.cea.fr/docs/Curie-software-documentation.html
 * Environment: modulefiles dedicated to prepare the environment, for example, get all necessary variables to use mpi2 to compile and even run programs
 * Tools: useful tools which can be used at any time (php, perl, ...)
 * Applications: High Performance Computers programs (CPMD, NAMD, ...)
-* Libraries: Those are tipycally loaded at a compilation time, they load into the environment the correct compiler and linker flags (FFTW, LAPACK, ...)
+* Libraries: Those are typically loaded at a compilation time, they load into the environment the correct compiler and linker flags (FFTW, LAPACK, ...)
 * Compilers: You can play with differents compilers and versions in this package (c, c++, fortran, java, ...)
 
 Ref: http://www.bsc.es/media/859.pdf , p. 19
@@ -651,7 +651,7 @@ zope
 * themes
 * tools
 
-### From ui10.hep.ntua.gr
+### From RH-family ui10.hep.ntua.gr
 
 ~~~
 Installed Groups:
@@ -715,7 +715,7 @@ Available Groups:
 
 Ref: yum grouplist
 
-### Sisyphys?
+### Sisyphus?
 
 * Accessibility
 * Archiving

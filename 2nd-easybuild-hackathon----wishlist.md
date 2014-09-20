@@ -2,8 +2,6 @@
 
 ### Wishlist by Fotis
 
-* #174/#121/#102 ; OSdependencies; it has become major priority to swap our info:
- http://hpcbios.readthedocs.org/en/latest/HPCBIOS_2012-90.html
 * Get local hands to work on items of issues: #333, #332, #269, #236, #192, #134
 * Users have fun with apps from "HPCBIOS_2012-97: Climate Science" & pointers
 * Users have fun with apps from "HPCBIOS_2012-94: Bioinformatics"  & pointers
@@ -14,6 +12,8 @@
 * Adjust: http://hpcbios.readthedocs.org/en/latest/HPC_Baseline_Configuration.html
 * discuss options for EasyDoc ; I'd like to promote Sphinx ; your takes?
 * allow to satisfy requirement levels like "MUST", "SHOULD", "MAY" in the policies
+* #174/#121/#102 ; OSdependencies; it has become major priority to swap some info:
+  http://hpcbios.readthedocs.org/en/latest/HPCBIOS_2012-90.html
 
 #### Details
 

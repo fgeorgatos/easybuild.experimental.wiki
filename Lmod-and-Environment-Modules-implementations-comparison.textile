@@ -1,6 +1,5 @@
 |Name:|Lmod|Environment Modules C|Environment Modules Tcl|
 |Implementation Language|Lua|C|Tcl|
-|Reference URL:|[1]|[2]|[3]|
 |Can read modulefiles in|Lua/Tcl|Tcl|Tcl|
 |Performance|ok, with cache|poor if >1000|poor if >1000?|
 |Available since:|2008|?|1991|
@@ -15,6 +14,7 @@
 |Can cache/"spider"|YES|NO|NO|
 |Organize by mpi/toolchain|YES|NO|NO|
 |Known to support flavors|NO|YES|?|
+|Reference URL:|[1]|[2]|[3]|
 
 [1] http://www.tacc.utexas.edu/tacc-projects/mclay/lmod
 [2] http://modules.sourceforge.net/

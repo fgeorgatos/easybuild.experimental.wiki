@@ -5,12 +5,13 @@ and those who simply wish to try out things, without committing to any particula
 * contributions under this repo may be beta, incomplete, broken or -worse- simply too risky
 * **you can create a subdirectory with your (github?) username and follow your own structure** or even,
 * let EasyBuild drive the contribution process for you via its automated submissions mechanism
+
 Play nice: do leave some reference of yours (email, IM handle or so), so that your job is traceable.
 
 The repo is made by Fotis Georgatos; you may thank for the hospitality but, expect no support!
 Be very conscious that this repo may have questionable code pushed by unknown 3rd parties. 
 It is wise to review the contributed examples and see if they fit your purpose and objectives.
-You have been warned! And now, that said, enjoy :)
+You have been warned! And now, that having been said, enjoy :)
 
 Leave the EasyBuild files you wish to contribute under: https://github.com/fgeorgatos/easybuild.experimental/tree/master/users
 You MUST create a subdirectory there (prefer to pick your github name)
